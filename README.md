@@ -36,3 +36,10 @@ The driver prints preorder, inorder and postorder traversals of the sample recor
 ## Design approach
 
 The Iterator pattern separates traversal from the internal tree representation. Inorder traversal of a BST visits its records by ascending key.
+
+
+## Demo screenshot
+
+Student record insertion and binary search tree traversal output.
+
+![Binary Search Tree Iterator Design Pattern demo output](08-Binary-Search-Tree-Iterator-Design-Pattern%281%29.png)
