@@ -1,32 +1,38 @@
-# Java-project
-# Binary Search Tree – Iterator Design Pattern
-This project demonstrates the implementation of the Iterator Design Pattern in Java to traverse a Binary Search Tree (BST) containing student records.
-Features
-- Stores student records containing first name, last name, department, and student ID.
-- Uses student IDs as keys for the Binary Search Tree.
+# Student Record Binary Search Tree
+
+A Java data structures project that stores student records in a binary search tree (BST) and provides three independent traversal strategies through the Iterator design pattern.
+
+## Features
+
+- Stores first name, last name, department and student ID.
+- Uses student ID as the tree key.
 - Implements the java.util.Iterator interface.
-- Supports three tree traversal methods:
-  - Preorder: Root → Left → Right
-  - Inorder: Left → Root → Right
-  - Postorder: Left → Right → Root
-- Displays student information based on the selected traversal method.
-Project Structure
-Class	Description
-StudentRecord	Represents student information.
-TreeNode	Represents an individual tree node.
-BinarySearchTree	Manages tree operations and provides iterators.
-Iterators	Implement the three traversal methods.
-Driver Class	Demonstrates tree insertion and traversal operations.
+- Supports three traversal orders:
 
+| Traversal | Order |
+| --- | --- |
+| Preorder | Root → Left → Right |
+| Inorder | Left → Root → Right |
+| Postorder | Left → Right → Root |
 
-Design Pattern
-Iterator Pattern
-The Iterator Design Pattern provides a way to sequentially access elements within a data structure without exposing its internal implementation. This project uses three independent iterators to support different traversal strategies while maintaining encapsulation and modularity.
-Technologies and Concepts
-- Java
-- Object-Oriented Programming (OOP)
-- Iterator Design Pattern
-- Binary Search Trees
-- Data Structures and Algorithms
-- Encapsulation
-- Java Collections Framework
+## Key classes
+
+- [StudentRecord](StudentRecord.java): stores student data.
+- [TreeNode](TreeNode.java): represents a tree node.
+- [BinarySearchTree](BinarySearchTree.java): manages insertion and traversal.
+- [Driver](Driver.java): inserts sample records and prints each traversal.
+
+## Build and run
+
+Requires a Java Development Kit (JDK).
+
+```bash
+javac *.java
+java Driver
+```
+
+The driver prints preorder, inorder and postorder traversals of the sample records.
+
+## Design approach
+
+The Iterator pattern separates traversal from the internal tree representation. Inorder traversal of a BST visits its records by ascending key.
